@@ -1,5 +1,5 @@
 <svg width="880" height="210" viewBox="0 0 880 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Anjali Kamal, full-stack developer</title>
+  <title id="title">Anjali Kamal, software developer</title>
   <desc id="desc">Building software with intention.</desc>
   <style>
     .label { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 2.4px; fill: #57606a; }
@@ -12,9 +12,9 @@
       .rule { stroke: #30363d; }
     }
   </style>
-  <text x="2" y="26" class="label">ANJALI KAMAL / FULL-STACK DEVELOPER</text>
+  <text x="2" y="26" class="label">ANJALI KAMAL / SOFTWARE DEVELOPER</text>
   <line x1="2" y1="45" x2="878" y2="45" class="rule" />
   <text x="2" y="113" class="headline">software should solve real problems.</text>
-  <text x="4" y="158" class="copy">full-stack products, thoughtful interfaces, and engineering that solves real problems.</text>
+  <text x="4" y="158" class="copy">Building useful products, reliable systems and thoughtful experiences.</text>
   <line x1="2" y1="192" x2="878" y2="192" class="rule" />
 </svg>

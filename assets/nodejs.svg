@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Node technology icon</title>
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="#43853D" />
+  <path d="M13 50V14h38" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="2" stroke-linecap="round"/>
+  <text x="32" y="37" text-anchor="middle" dominant-baseline="middle"
+        fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Node</text>
+</svg>
